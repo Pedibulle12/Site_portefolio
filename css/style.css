@@ -1,0 +1,103 @@
+* { box-sizing: border-box;}
+
+.classe_liens {
+    color: black;
+    text-decoration: none;
+}
+
+.classe_liens_nav {
+    color: white;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    top: 0;
+    position: sticky;
+    font-size: 27px;
+    color:white;
+    font-weight: 550;
+    text-decoration: none;
+    padding: 0.6em;
+    background-color: black;
+    flex-direction: row;
+    justify-content: space-between;
+    padding-left: 3em;
+    padding-right: 3em;
+}
+
+body {
+    background-color:whitesmoke;
+    color: black;
+    font-family: "Barlow", sans-serif;
+    margin: 0;
+}
+
+h1{
+    font-size: 3.5em;
+    text-align: center;
+}
+
+
+p{
+    font-size: 1.1em;
+}
+
+div{
+    display: flex;
+    color: white;
+    padding: 12em;
+    flex-direction: column;
+    gap: 1em;
+}
+
+footer{
+    background-color: black;padding: 1em;
+    color: white;
+    text-align: center;
+}
+
+.centre{
+    text-align: center;
+}
+
+.photo{
+    display: flex;
+    background-position: center;
+    width: auto;
+    height: 41em;
+
+}
+
+.gros_bloc_la{
+    display: flex;
+    color: black;
+    margin: 6em;
+    height: 70em;
+    background-color: white;
+    flex: 1 1 300px;
+    padding: 1em;
+    margin-top: 5em;
+    box-shadow: rgba(0, 0, 0, 0.06) 0px 1px 1px 0px, rgba(0, 0, 0, 0.2) 0px 2px 5px 0px;
+}
+
+.texte_pres{
+    display: flex;
+    text-wrap: wrap;
+    font-size: large;
+    border: 0.01em solid;
+    width: 50em;
+    max-width: fit-content;
+    margin: 1em;
+    padding: 1em;
+    flex: 1 1 300px;
+    flex-direction: column;
+    margin: auto;
+    padding: auto;
+}
+
+.titre_pres{
+    display: flex;
+    font-size: 2rem;
+
+}
